@@ -26,5 +26,8 @@ def load_config(file_path):
     source = articles.get('source')
     if not isinstance(source, str):
         raise ConfigError('generate.articles.source 错误: 必须是字符串')
+    saveto = articles.get('saveto')
+    if not isinstance(saveto, str):
+        raise ConfigError('generate.articles.saveto 错误: 必须是字符串')
 
     return config
