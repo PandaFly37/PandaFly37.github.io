@@ -1,0 +1,5 @@
+generate:
+  templates: 'generator/templates'
+  articles:
+    source: 'articles_md'
+    saveto: 'articles'
